@@ -1,0 +1,245 @@
+*{
+    margin: 0;
+ font-family: Arial;
+border: border-box;
+}
+.navebar{
+    height:60px;
+    background-color: #0F1111;
+    color: white;  
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly ;
+}
+.navebarlogo{
+height: 50px;
+width: 110px;
+}
+.logo{
+    background-image: url("logo.png");
+   background-size: cover;
+    height: 50px;
+    width: 100%;
+}
+.border{
+    border:2px solid transparent;
+}
+.border:hover{
+    border: 2px solid white;
+}
+.first-add{
+color: #cccccc;
+font-size: 0.86rem;
+margin-left: 10px;
+}
+.second-add{
+    font-size: 1rem;
+    margin-left:2px;
+}
+.address-icon{
+    display: flex;
+    align-items: center;
+}
+#location{
+    margin-left: 10px;
+}
+.search-nave{
+    display: flex;
+    background-color: pink;
+margin-left: 10px;
+border-radius:4px;
+height: 40px;
+width: 620px;
+
+}
+.search-select{
+    border-top-left-radius: 4px;
+     border-bottom-left-radius:4px;
+    background-color: #f3f3f3;
+    width: 50px;
+    text-align: center;
+    border: none;
+}
+.search-bar{
+width: 100%;
+border: none;
+font-size: 1rem;
+}
+.search-icon{
+    width: 40px;
+    display: flex;
+    justify-content: center;
+align-items: center;
+font-size: 1.2rem;
+background-color: rgb(255, 159, 34);
+border-top-right-radius: 4px;
+border-bottom-right-radius: 4px;
+color: #0F1111;
+}
+span{
+font-size: 0.7rem;
+}
+
+.acc{
+    font-size: 0.89rem;
+    font-weight: 700;
+}
+.order{
+    font-size :0.89rem;
+    font-weight: 700; 
+}
+.karticon i{
+    font-size: 1.6rem;
+}
+.panel{
+ height: 40px;
+    background-color: #222f3d;
+    color: white;
+    display: flex;
+    align-items: center;
+ justify-content: space-evenly;
+}
+.panel i{
+    font-size: 20px;
+}
+.panel-opts{
+    width: 80%;
+    display: flex;
+    font-size: 0.85rem;
+ 
+}
+.panel-opts p{
+    margin-left:25px;
+    display: inline;
+}   
+.shop{
+    font-weight: 700;
+    font-size: 0.9rem;
+}
+.hero-section{
+    height:400px;
+    background-size: cover;
+    /*background-image:url("background.jpg");*//* optional back ground image*/
+    background-image: url("backgroundimg.jpg");
+display: flex;
+justify-content: center;
+align-items: end;
+   
+}
+.hero-msg{
+    color: black;
+    background-color: white;
+    height: 40px;
+    width: 90%;
+   justify-content: center;
+   align-items: center;
+    display: flex;
+    margin-bottom: 50px;
+    font-size: 0.85rem;
+}
+.hero-msg a{
+    text-decoration: none;
+    color: #007185;
+}
+.shop-items{
+    background-color:#c7b8a9;
+    display: flex;
+    flex-wrap: wrap;
+     justify-content: space-evenly;
+}
+.box{
+    height: 40  0px;
+    width: 23%;
+    background-color: white;
+    /*border: 2px solid black;*/
+    margin-bottom: 50px;
+    margin-top:15px;
+    padding: 20px 0px 25px;
+}
+.imgbox1{
+    height: 300px;
+    background-size: cover;
+    margin-top: 1rem;
+}
+.imgbox2{
+    height: 300px;
+    background-size: cover;
+    margin-top: 3rem;
+}
+.imgbox3{
+    height: 300px;
+    background-size: cover;
+    margin-top: 1rem;
+}
+
+.box-content{
+    margin-left: 20px;
+    margin-right: 20px;
+}
+.box-content a{
+    text-decoration: none;
+    color: #007185;
+}
+.box-content p{
+    margin-top: 15px;
+}
+.foot-panel1{
+    height: 50px;
+    background-color:#37475a ;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.foot-panel2{
+    height: 500px;
+    background-color: #222f3d;
+    color: white;
+    display: flex;
+    justify-content: space-evenly;
+}
+.foot-panel2 a{
+text-decoration: none;
+color: #dddddd;
+display: flex;    
+margin-top: 15px;
+}
+ul{
+    margin-top: 25px;
+}
+
+.foot-panel3{
+    height: 80px;
+    background-color:  #011223;
+    border-top: 0.5px solid rgb(239, 237, 243);
+    color: white;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+}
+.logo{
+      background-image: url("logo.png");
+   background-size: cover;
+    height: 50px;
+    width: 110px;
+}
+.foot-panel4{
+    background-color: #131a22;
+    height: 100px;
+}
+.pages{
+text-align: center;
+padding-top: 20px;
+    font-size: 0.9rem;
+}
+.foot-panel4 a{
+    color: #dddddd;
+    text-decoration: none;
+  margin-left: 12px;
+}
+.copy{
+    color: #dddddd;
+text-align: center;
+font-size: 0.8rem;
+padding-top: 10px;
+}
